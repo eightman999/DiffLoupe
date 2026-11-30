@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # DiffLoupe
 
 フォルダ・ファイルを比較する差分ツール「ディフルーペ」。
@@ -43,3 +45,7 @@ DiffLoupe/
   - `SwiftUI/tools/generate_license.swift`
 
 Copyright (c) 2026 eightman999 (Furin-lab)
+
+---
+
+**Sponsor:** If this project is useful to you, consider [sponsoring @eightman999](https://github.com/sponsors/eightman999).
